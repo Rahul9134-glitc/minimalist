@@ -28,4 +28,4 @@ To run this project locally, follow these simple steps:
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/your-username/minimalist-bento-portfolio.git](https://github.com/your-username/minimalist-bento-portfolio.git)
+   git clone rendering on vercel link [https://minimalist2.vercel.app/] github(https://github.com/Rahul9134-glitc/minimalist2)
